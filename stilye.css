@@ -1,0 +1,91 @@
+   .j {
+    width: 70px;
+    gap: 500px;
+    display: flex;
+    margin-right: 500px;
+    margin-bottom: 200px;
+    align-items: center;
+}
+.b {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    animation: muha 3s 2s forwards;
+    opacity: 0;
+}
+.h {
+    gap: 200px;
+}
+.i {
+    gap: 30px;
+    display: flex;
+    margin-right: 120px;
+    color: gray;
+    margin-bottom: 200px;
+}
+.e {
+    width: 600px;  
+
+}
+button {
+    padding: 10px;
+    border: none;
+    color: white;
+    background-color: orange;
+}
+.g {
+    color: black;
+}
+.k {
+    color: gray;
+}
+.l {
+    margin-bottom: 200px;
+}
+.f {
+    display: flex;
+}
+.n {
+    width: 500px;
+    margin-left: 800px;
+    margin-bottom: 500px;
+    display: flex;
+}
+.o {
+
+    align-items: center;
+}
+.r {
+    color: gray;
+}
+.c {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+    animation: rt 4s 2s forwards;
+    opacity: 0;
+}
+@keyframes rt {
+    from {
+    background-color: white;
+    transform: translateX(300px);
+    }
+    to {
+    transform: translateX(0px);
+    opacity: 1;
+    }
+}
+.z{
+    align-items: center;
+}
+@keyframes muha {
+    from {
+    background-color: white;
+    transform: translateY(300px);
+    }
+    to {
+    transform: translateY(0px);
+    opacity: 1;
+    }
+}
